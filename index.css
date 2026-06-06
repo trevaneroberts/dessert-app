@@ -1,0 +1,185 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F5F5F5;
+} 
+
+main{
+    margin: 0;
+    padding: 30px;
+}
+
+header{
+    background: #FFB6C1;
+    color: #444444;
+    padding: 60px 20px;
+    background-image: url(ice-cream.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;    
+}
+
+header h1{
+    margin: 0;
+    font-size: 20px;
+}
+
+header p{
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.menu-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.menu-left{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.menu-info{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.menu-info h2,
+.menu-info h3,
+.menu-info p{
+    margin: 0;
+}
+
+.emoji{
+    font-size: 50px;
+}
+
+.add-btn{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid #DEDEDE;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.order-section{
+    margin-top: 40px;
+}
+
+.order-title{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.order-items{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.order-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-item-left{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.order-item-name,
+.order-item-price,
+.total-label,
+.total-price {
+  font-size: 18px;
+}
+
+.remove-btn{
+    border: none;
+    background: none;
+    color: #bbb;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.order-divider{
+    border-top: 2px solid #393333;
+    margin: 20px 0 15px;
+}
+
+.total-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.complete-order-btn{
+    width: 100%;
+    border: none;
+    padding: 18px 0;
+    background: #87CEEB;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.3)
+}
+
+.modal-content{
+    background: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: balck solid;
+}
+
+.modal-content input{
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.modal-content button{
+    height: 45px;
+    border: none;
+    border-radius: 6px;
+    background: #87CEEB;
+    color: white;
+    cursor: pointer;
+}
+
+.thank-you{
+    background: #87CEEB;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+}
